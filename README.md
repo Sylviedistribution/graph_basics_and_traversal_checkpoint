@@ -64,21 +64,31 @@ Graph visualization:
   3
 ```
 🧪 Usage Example
+
 Step 1 — Define graph size
 Enter the size of the graph: 4
 
 Step 2 — Add edges
 1 → Add Edge
+
 Enter first vertex: 0
+
 Enter second vertex: 1
+
 1 → Add Edge
+
 Enter first vertex: 0
+
 Enter second vertex: 2
+
 1 → Add Edge
+
 Enter first vertex: 1
+
 Enter second vertex: 3
 
 Step 3 — BFS traversal
+
 5 → BFS
 Enter the starting vertex for BFS: 0
 
