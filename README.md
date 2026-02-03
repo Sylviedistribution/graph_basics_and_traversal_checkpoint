@@ -55,14 +55,14 @@ Example:
 2 → [0]
 3 → [1]
 
+```js
 Graph visualization:
-
     0
    / \
   1   2
   |
   3
-
+```
 🧪 Usage Example
 Step 1 — Define graph size
 Enter the size of the graph: 4
